@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "name": "Global Tech Summit",
+        "date": "May 15, 2025",
+        "time": "9:00 AM",
+        "location": "San Francisco, CA",
+        "description": "Join industry leaders for a day of innovation, networking, and the latest trends in AI and software engineering.",
+        "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 2,
+        "name": "Summer Jazz Fest",
+        "date": "June 10, 2025",
+        "time": "4:00 PM",
+        "location": "Millennium Park, Chicago",
+        "description": "A vibrant celebration of jazz featuring world-renowned musicians under the open sky. Free entry for all ages.",
+        "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 3,
+        "name": "Wellness Yoga Retreat",
+        "date": "July 05, 2025",
+        "time": "7:00 AM",
+        "location": "Sedona, AZ",
+        "description": "Reconnect with your inner self in the heart of the red rocks. Includes guided meditation and sunrise yoga sessions.",
+        "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 4,
+        "name": "Art & Wine Evening",
+        "date": "May 22, 2025",
+        "time": "6:30 PM",
+        "location": "SOHO, New York",
+        "description": "An elegant evening exploring local art galleries with curated wine pairings and live acoustic music.",
+        "image": "https://images.unsplash.com/photo-1519750157634-b6d493a0f77c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 5,
+        "name": "Marathon Walk for Charity",
+        "date": "August 12, 2025",
+        "time": "8:00 AM",
+        "location": "Boston, MA",
+        "description": "Walk for a cause! Join thousands in our annual charity marathon to support local youth education programs.",
+        "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 6,
+        "name": "Culinary Masters Class",
+        "date": "June 28, 2025",
+        "time": "11:00 AM",
+        "location": "Seattle, WA",
+        "description": "Learn secret techniques from Michelin-starred chefs in this hands-on intensive cooking workshop.",
+        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 7,
+        "name": "Future of Robotics Expo",
+        "date": "September 18, 2025",
+        "time": "10:00 AM",
+        "location": "Pittsburgh, PA",
+        "description": "Experience the next wave of automation with live robot demonstrations and AI-powered hardware exhibits.",
+        "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 8,
+        "name": "Mountain Biking Challenge",
+        "date": "August 30, 2025",
+        "time": "7:30 AM",
+        "location": "Boulder, CO",
+        "description": "Navigate the rugged trails of the Flatirons in our most challenging mountain biking event of the season.",
+        "image": "https://images.unsplash.com/photo-1444491741275-3747c53c99b4?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 9,
+        "name": "Retro Gaming Night",
+        "date": "May 30, 2025",
+        "time": "8:00 PM",
+        "location": "Austin, TX",
+        "description": "Dust off your controllers! A nostalgic night of arcade classics, console tournaments, and pixel art displays.",
+        "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80"
+    }
+]

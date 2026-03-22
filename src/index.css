@@ -1,0 +1,20 @@
+/* Reset */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Brand Colors */
+  --primary: #00ba7c;
+  --primary-hover: #009664;
+  --primary-light: rgba(79, 70, 229, 0.1);
+  --primary-semi: rgba(79, 70, 229, 0.2);
+
+  --bg-body: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-light: #e2e8f0;
+}

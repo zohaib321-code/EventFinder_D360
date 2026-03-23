@@ -35,6 +35,7 @@
     color: var(--text-main);
     outline: none;
     width: 360px;
+    max-width: 100%;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     background: #ffffff;
     box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
@@ -48,7 +49,7 @@
 
 .events-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
     gap: 40px;
 }
 
@@ -62,7 +63,7 @@
 
 @media (max-width: 900px) {
     .events-grid {
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
         gap: 24px;
     }
 }
@@ -75,11 +76,12 @@
     .featured-events-header {
         flex-direction: column;
         align-items: stretch;
+        text-align: center;
+        gap: 24px;
     }
 
     .featured-events-title {
         font-size: 28px;
-        text-align: center;
     }
 
     .search-bar {
